@@ -1,0 +1,6 @@
+streamlit
+gspread
+oauth2client
+streamlit-folium
+folium
+streamlit_js_eval
